@@ -1,0 +1,22 @@
+KI-Tutor Topic Classifier - Classification Report
+================================================
+
+Test Loss: 0.1574
+Test Accuracy: 1.0000
+
+              precision    recall  f1-score   support
+
+          a1       1.00      1.00      1.00         1
+          v1       1.00      1.00      1.00         5
+          v2       1.00      1.00      1.00         2
+          v3       1.00      1.00      1.00         4
+          v4       1.00      1.00      1.00         7
+          v5       1.00      1.00      1.00         2
+          v6       1.00      1.00      1.00         3
+          v7       1.00      1.00      1.00         5
+          v8       1.00      1.00      1.00         1
+          v9       1.00      1.00      1.00         1
+
+    accuracy                           1.00        31
+   macro avg       1.00      1.00      1.00        31
+weighted avg       1.00      1.00      1.00        31

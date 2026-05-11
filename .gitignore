@@ -1,0 +1,13 @@
+data/raw/a1/a1.pdf
+data/raw/v1/v1.pdf
+data/raw/v2/v2.pdf
+data/raw/v3/v3.pdf
+data/raw/v4/v4.pdf
+data/raw/v5/v5.pdf
+data/raw/v6/v6.pdf
+data/raw/v7/v7.pdf
+data/raw/v8/v8.pdf
+data/raw/v9/v9.pdf
+.venv/Lib/site-packages/absl/flags/_flagvalues.py
+.venv/
+models/topic_classifier.keras
